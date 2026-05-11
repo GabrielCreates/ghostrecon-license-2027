@@ -1,0 +1,7 @@
+# GhostRecon Dependencies
+# All core modules use Python stdlib only
+# Kali Linux tools required: nmap, whois, dig (dnsutils)
+
+# Optional: install for enhanced features
+# python-nmap>=0.7.1
+# dnspython>=2.4.0
